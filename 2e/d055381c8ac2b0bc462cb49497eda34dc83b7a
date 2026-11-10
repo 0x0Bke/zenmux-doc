@@ -1,0 +1,214 @@
+docs/sdd/2026-11-04-navigation-sdd.md
+  s_a642740bcdb55b::t_02059a32ed4335 1,26-35,38-39,41-42,44-52,54-55
+  s_a642740bcdb55b::t_f493e007ad8d95 37,43,53
+  s_a642740bcdb55b::t_e53a93fd50260f 71-86
+  s_a642740bcdb55b::t_9c594b55a95960 101
+  s_a642740bcdb55b::t_61f0bb01ae47ef 102-103
+  s_a642740bcdb55b::t_c430ff6dd0c5ec 2-13,15-25
+  s_a642740bcdb55b::t_3ad18a6d8cc9f4 14
+  s_a642740bcdb55b::t_5d4cbd5abfbc81 151-154
+  s_a642740bcdb55b::t_cec2d7e26eb6f3 149-150
+  s_a642740bcdb55b::t_215c365fdce306 36,40,56-70,87-100,104-148
+docs_source/zh/config.ts
+  s_a642740bcdb55b::t_c303e27e4a089f 311
+  s_a642740bcdb55b::t_9778dacf6b1d47 123-124
+docs_source/.vitepress/theme/icons/IconCampaign.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_2f3a61df2fbe39 3
+docs_source/.vitepress/theme/icons/IconEndpoints.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_008a2d3aaffe38 3
+docs_source/.vitepress/theme/icons/IconQuickstart.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_8680d37e197bdb 3
+docs_source/.vitepress/theme/icons/Web.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_ce03a741993b6a 3
+docs_source/.vitepress/theme/index.ts
+  s_a642740bcdb55b::t_9778dacf6b1d47 34-35,324
+  s_a642740bcdb55b::t_e7bd9555a22776 37,327
+  s_a642740bcdb55b::t_ab16ac470ca5e0 36
+docs_source/.vitepress/theme/navigation/NavigationIcon.vue
+  s_a642740bcdb55b::t_7f7606cca13225 3,14
+  s_a642740bcdb55b::t_e7bd9555a22776 4,6,15-18
+  s_a642740bcdb55b::t_bf03daae7c7380 5
+  s_a642740bcdb55b::t_18812c83882512 1-2,7-13
+docs_source/.vitepress/theme/icons/IconPerformance.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_a482da94a293ec 3
+docs_source/.vitepress/theme/icons/IconVideo_studio.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_5003bce66a94af 3
+docs_source/.vitepress/theme/icons/IconNavigationChevronDown.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_87c0077b6eb124 3
+docs_source/.vitepress/theme/icons/IconHelp.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_cc3eb47173e7a5 3
+docs_source/.vitepress/theme/navigation/NavigationEntry.vue
+  s_a642740bcdb55b::t_1419469a23b2f9 1-29,31-46
+  s_a642740bcdb55b::t_14d5347786b481 30
+docs_source/.vitepress/theme/icons/IconHeaderSearch.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_f10630f952e180 3
+docs_source/.vitepress/theme/icons/IconThemeDark.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_404c8652ad4508 3
+docs_source/.vitepress/theme/composables/use-auth.ts
+  s_a642740bcdb55b::t_7f7606cca13225 17-18,25,35,46-47,85,101-102,131
+docs_source/.vitepress/theme/icons/IconIntegration.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_ac5e847f74f40e 3
+docs_source/.vitepress/theme/icons/IconMap.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_b76f9d50065944 3
+docs_source/.vitepress/theme/icons/IconGithub.vue
+  s_a642740bcdb55b::t_db3c663d158380 1,3,8
+scripts/sync-home-navigation.cjs
+  s_a642740bcdb55b::t_7f7606cca13225 1-12,35-37
+  s_a642740bcdb55b::t_f4cebb3473f4d8 33,49,106
+  s_a642740bcdb55b::t_34ff783547d7c7 13-32,34,50
+  s_a642740bcdb55b::t_e7bd9555a22776 38-48,51-83,85-105,107-111
+  s_a642740bcdb55b::t_88e9f80cc1dfd0 84
+docs_source/.vitepress/theme/icons/IconNavigationClose.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_3be1db8cabee5f 3
+docs_source/.vitepress/theme/navigation/text.ts
+  s_a642740bcdb55b::t_7f7606cca13225 1-800
+docs_source/.vitepress/theme/icons/IconDesktop.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_89124ae2b82788 3
+docs_source/.vitepress/theme/icons/IconBilling.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,7
+  s_a642740bcdb55b::t_8fd1f96803e923 3
+docs_source/.vitepress/theme/navigation/HeaderIcons.vue
+  s_a642740bcdb55b::t_f4cebb3473f4d8 6,25
+  s_a642740bcdb55b::t_e7bd9555a22776 1-5,7-10,13-24,26-28
+  s_a642740bcdb55b::t_da1dbe5fbba8ea 11-12
+docs_source/.vitepress/theme/icons/IconAgent.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_55fe4dce9bad49 3
+docs_source/.vitepress/theme/icons/IconChangelog.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_acc956cd6459a4 3
+docs_source/.vitepress/theme/icons/IconNavigationLibrary.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_55a9eae1ebe6e7 3
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_a642740bcdb55b::t_e53a93fd50260f 52
+  s_a642740bcdb55b::t_bf03daae7c7380 35
+  s_a642740bcdb55b::t_36b6b2ca60d09b 2-3,14,20,23
+  s_a642740bcdb55b::t_f4cebb3473f4d8 48-49,73-77,81
+  s_a642740bcdb55b::t_ab16ac470ca5e0 65-72,78-80,82,117,121
+  s_a642740bcdb55b::t_14d5347786b481 1,7,18,24-25,27,29,50,60
+  s_a642740bcdb55b::t_9778dacf6b1d47 4-5,8-9,15-17,19,21-22,26,28,30-34,36-47,51,53-59,61-64,113
+  s_a642740bcdb55b::t_7831c71d6eff79 90-92
+  s_a642740bcdb55b::t_e7bd9555a22776 101-102
+  s_a642740bcdb55b::t_34ff783547d7c7 106-107
+  s_a642740bcdb55b::t_cacc1d8c5d6a97 6,10-13,83-89,93-100,103-105,108-112,114-116,118-120,122-123
+docs_source/.vitepress/theme/icons/Icon3dmodels.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_eb819354b4901c 3
+docs_source/.vitepress/theme/icons/IconMenu.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_88ec9069bde3ff 3
+docs_source/.vitepress/theme/navigation/NavigationPanel.vue
+  s_a642740bcdb55b::t_1419469a23b2f9 1-5,13-15,17-29
+  s_a642740bcdb55b::t_514c6ffd17da79 6-12,16
+docs_source/.vitepress/theme/icons/IconInsurance.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_e319f05c0a8522 3
+docs_source/en/config.ts
+  s_a642740bcdb55b::t_65e11e052fbf35 303
+  s_a642740bcdb55b::t_9778dacf6b1d47 121-122
+docs_source/.vitepress/theme/navigation/icons.ts
+  s_a642740bcdb55b::t_bf03daae7c7380 79
+  s_a642740bcdb55b::t_db3c663d158380 36,39,78
+  s_a642740bcdb55b::t_e7bd9555a22776 1-3,5-35,40-77
+  s_a642740bcdb55b::t_1419469a23b2f9 4
+  s_a642740bcdb55b::t_ab16ac470ca5e0 38
+  s_a642740bcdb55b::t_fc73a2b233c25c 37
+docs_source/en/best-practices/index.md
+  s_a642740bcdb55b::t_88b3e428b5e648 1-52
+docs_source/.vitepress/theme/icons/IconSubscriptionWallet.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_e56ae5367f58d9 3
+docs_source/.vitepress/theme/navigation/config.ts
+  s_a642740bcdb55b::t_7f7606cca13225 1-314
+docs_source/.vitepress/theme/icons/IconPdf.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_3b19e0c22f6885 3
+docs_source/.vitepress/theme/icons/IconChat_studio.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_85f9c547c55882 3
+docs_source/.vitepress/theme/navigation/SiteNavigation.vue
+  s_a642740bcdb55b::t_efb9316e86bee6 57-59
+  s_a642740bcdb55b::t_ab16ac470ca5e0 9,12,61,144
+  s_a642740bcdb55b::t_14d5347786b481 10,27-30
+  s_a642740bcdb55b::t_1419469a23b2f9 1-7,11,13-21,23-26,31,34-35,37-56,60,62-66,68,70,74,106-123,126,128-129,131,134-136,138-143,145-149
+  s_a642740bcdb55b::t_bf03daae7c7380 8,130,137
+  s_a642740bcdb55b::t_2b15f7744b2448 22,32-33,36,67,69,71-73,75-105,124-125,127,132-133
+docs_source/.vitepress/theme/navigation/use-navigation.ts
+  s_a642740bcdb55b::t_efb9316e86bee6 28-30
+  s_a642740bcdb55b::t_b92eafffd4b108 52
+  s_a642740bcdb55b::t_7f7606cca13225 1-27,31-51,53-63
+docs_source/.vitepress/theme/breadcrumb.vue
+  s_a642740bcdb55b::t_e420620eb0b2a8 138
+docs_source/.vitepress/theme/icons/IconDocs.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_9ae229e91d80d7 3
+docs_source/.vitepress/theme/login.vue
+  s_a642740bcdb55b::t_94e10d82517dd0 322-324,333,338,363,497-500,619,644-647,666,680,688,696-703
+  s_a642740bcdb55b::t_4715e99ad11f8e 518-519
+  s_a642740bcdb55b::t_4ad7c204e96860 609,616
+  s_a642740bcdb55b::t_9778dacf6b1d47 3,175-177,192-194,212-213,225-227,235
+  s_a642740bcdb55b::t_efb9316e86bee6 230-231,234
+  s_a642740bcdb55b::t_14d5347786b481 66,606-608
+  s_a642740bcdb55b::t_b92eafffd4b108 70,80,91,105-106,108,114,136,141,172,228,232-233,266
+  s_a642740bcdb55b::t_ab9c2b532da230 320
+docs_source/.vitepress/theme/icons/IconGuide.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_5592451374c713 3
+docs_source/.vitepress/theme/icons/IconImage_studio.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_cd30596a634c07 3
+docs_source/.vitepress/theme/navigation/HeaderTheme.vue
+  s_a642740bcdb55b::t_ab16ac470ca5e0 1-26
+docs_source/.vitepress/theme/navigation/use-navigation-theme.ts
+  s_a642740bcdb55b::t_5e9cd8c7969b67 1,3-4,6-11,13-18,20,23-28
+  s_a642740bcdb55b::t_ab16ac470ca5e0 2,5,12,19,21-22,29-31
+docs_source/.vitepress/theme/icons/Shutdown.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_4ca3188e137151 3
+.gitignore
+  s_a642740bcdb55b::t_651d522480ed2d 7-8,29
+docs_source/.vitepress/theme/icons/IconSetting_03.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1,8
+  s_a642740bcdb55b::t_21869c25a6f9ee 3
+docs_source/zh/best-practices/index.md
+  s_a642740bcdb55b::t_3446eac5c29089 1-52
+docs_source/.vitepress/theme/icons/IconThemeLight.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_6150f33cad6eba 3
+docs_source/.vitepress/config.mts
+  s_a642740bcdb55b::t_e420620eb0b2a8 1,26,28,774,825
+docs_source/.vitepress/theme/icons/IconAgent_regular.vue
+  s_a642740bcdb55b::t_e7bd9555a22776 1-2,4-8
+  s_a642740bcdb55b::t_45706bfaa30f24 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2ed055381c8ac2b0bc462cb49497eda34dc83b7a",
+  "prompts": {},
+  "sessions": {
+    "s_a642740bcdb55b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f52-955d-7512-bc2e-6db5a502e2f2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
