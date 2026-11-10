@@ -1,0 +1,23 @@
+docs/sdd/2026-11-04-navigation-sdd.md
+  s_a642740bcdb55b::t_492e7aa1e7c435 155-169
+docs_source/.vitepress/theme/navigation/SiteNavigation.vue
+  s_a642740bcdb55b::t_4446b20b826ea3 110
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_a642740bcdb55b::t_e8bcca8cb444f6 53,59,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7e1e2a00a74dc1234600b8c5fc2b0d567d4186db",
+  "prompts": {},
+  "sessions": {
+    "s_a642740bcdb55b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f52-955d-7512-bc2e-6db5a502e2f2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
