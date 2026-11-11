@@ -1,0 +1,19 @@
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_a642740bcdb55b::t_504d654be7c991 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1f7804dfa95a7d0e2bf80650ea4da516d1a192ac",
+  "prompts": {},
+  "sessions": {
+    "s_a642740bcdb55b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f52-955d-7512-bc2e-6db5a502e2f2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
