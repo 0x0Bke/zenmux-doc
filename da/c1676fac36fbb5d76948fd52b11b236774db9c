@@ -1,0 +1,72 @@
+docs_source/.vitepress/theme/login/MobileUserMenu.vue
+  s_a642740bcdb55b::t_4d392f66f1703d 1-445
+docs_source/.vitepress/theme/navigation/mobileAccountMenu.ts
+  s_a642740bcdb55b::t_032c262dc6ad96 61-221
+  s_a642740bcdb55b::t_58f03302fbf80d 1-60,222-231
+docs/sdd/2026-11-04-navigation-sdd.md
+  s_a642740bcdb55b::t_45982b65077875 170-244
+docs_source/.vitepress/theme/composables/use-auth.ts
+  s_a642740bcdb55b::t_426dd2323728af 2,14-16,23-26,56-59,70-72,118-121,137-144,171-186,189
+docs_source/.vitepress/theme/icons/Chat.vue
+  s_a642740bcdb55b::t_12558b74444bf9 1,3,8
+docs_source/.vitepress/theme/icons/Checked.vue
+  s_a642740bcdb55b::t_c9db732aadd5f7 1,3,8
+docs_source/.vitepress/theme/icons/Costs.vue
+  s_a642740bcdb55b::t_3596925adfaed5 1,3,8
+docs_source/.vitepress/theme/icons/IconBusiness.vue
+  s_a642740bcdb55b::t_2ba9a353298b4d 1-8
+docs_source/.vitepress/theme/icons/IconChevron_up_down.vue
+  s_a642740bcdb55b::t_94efdd1217b715 1-8
+docs_source/.vitepress/theme/icons/IconComponent.vue
+  s_a642740bcdb55b::t_ed54151a3868f3 1-8
+docs_source/.vitepress/theme/icons/IconDashboard.vue
+  s_a642740bcdb55b::t_0af3dd47b7f16d 1,3,8
+docs_source/.vitepress/theme/icons/IconGiftcard.vue
+  s_a642740bcdb55b::t_81b88ab3da8700 1-8
+docs_source/.vitepress/theme/icons/IconKeychain.vue
+  s_a642740bcdb55b::t_c09bbba7ffb0c4 1,3,8
+docs_source/.vitepress/theme/icons/IconPay_as_you_go.vue
+  s_a642740bcdb55b::t_db1d7b00deab58 1,3,8
+docs_source/.vitepress/theme/icons/IconSetting_01.vue
+  s_a642740bcdb55b::t_e12b88fbb0bbd1 1,3,8
+docs_source/.vitepress/theme/icons/IconUser_group.vue
+  s_a642740bcdb55b::t_3f18f856ae4344 1,3,8
+docs_source/.vitepress/theme/icons/IconVideo.vue
+  s_a642740bcdb55b::t_d7c46ebdd7f7c6 1,3,8
+docs_source/.vitepress/theme/icons/Logo_1.vue
+  s_a642740bcdb55b::t_269a750d8d5fc3 1,3,8
+docs_source/.vitepress/theme/icons/Logs.vue
+  s_a642740bcdb55b::t_0080a5446037b5 1,3,8
+docs_source/.vitepress/theme/icons/Usage.vue
+  s_a642740bcdb55b::t_db3bc4f6d52cb1 1,3,8
+docs_source/.vitepress/theme/login.vue
+  s_a642740bcdb55b::t_0cab229b7998de 20-52,54-55,121-154,173,205,211,246,264,356,779-789
+docs_source/.vitepress/theme/navigation/SiteNavigation.vue
+  s_a642740bcdb55b::t_2b67ffe117cada 9-10,42,137-157
+docs_source/.vitepress/theme/navigation/config.ts
+  s_a642740bcdb55b::t_fcac8e330109e6 48-50,232,241-247,289-294
+docs_source/.vitepress/theme/navigation/icons.ts
+  s_a642740bcdb55b::t_c21f71e2f817ff 23-24,30-43,53,75-76,84-102
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_a642740bcdb55b::t_40a0f5810045d2 33-51
+docs_source/.vitepress/theme/navigation/use-navigation.ts
+  s_a642740bcdb55b::t_d9f150bb3b0ebe 13,21,33,51,56,63,65-66
+scripts/sync-home-navigation.cjs
+  s_a642740bcdb55b::t_85a0f66260606a 9,33,45,47,51-52,105-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dac1676fac36fbb5d76948fd52b11b236774db9c",
+  "prompts": {},
+  "sessions": {
+    "s_a642740bcdb55b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f52-955d-7512-bc2e-6db5a502e2f2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
