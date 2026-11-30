@@ -1,0 +1,24 @@
+docs_source/.vitepress/theme/navigation/use-navigation.ts
+  s_a642740bcdb55b::t_e261e6c48d3d01 14,23,36
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_a642740bcdb55b::t_e261e6c48d3d01 126-128,132,134-137
+  s_a642740bcdb55b::t_68512fc6d4e38c 129,131,133
+docs_source/.vitepress/theme/login.vue
+  s_a642740bcdb55b::t_e261e6c48d3d01 2,179,215,358,420-421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ea1d80479c0bcd5d598f471c0ddec6c6e4a24b58",
+  "prompts": {},
+  "sessions": {
+    "s_a642740bcdb55b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f52-955d-7512-bc2e-6db5a502e2f2",
+        "model": "openai/gpt-6.2-astra"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
