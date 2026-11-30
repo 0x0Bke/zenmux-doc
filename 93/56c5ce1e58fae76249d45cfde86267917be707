@@ -1,0 +1,19 @@
+docs_source/.vitepress/theme/navigation/navigation.css
+  s_953e572b28282b::t_15b9f21c695149 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9356c5ce1e58fae76249d45cfde86267917be707",
+  "prompts": {},
+  "sessions": {
+    "s_953e572b28282b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21198-6ea8-71b2-8f3b-e61d82644cb6",
+        "model": "google/gemini-4-hydrogen"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
