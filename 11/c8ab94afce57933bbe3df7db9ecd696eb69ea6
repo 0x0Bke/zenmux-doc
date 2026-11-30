@@ -1,0 +1,37 @@
+blog/en/free-ai-model-comparison-tools-trial-costs.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-147
+blog/en/deepseek-one-key-catalogue-verification.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-208
+blog/ko/enterprise-llm-gateway-permission-check.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-148
+blog/en/openai-compatible-failover-testing.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-180
+blog/ja/ai-gateway-429-incident-log.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-162
+blog/en/gemini-api-getting-started.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-201
+blog/en/gpt-api-gateway-image-video-testing.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-147
+blog/en/claude-api-proxy-cost-guide.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-165
+blog/ko/claude-code-project-settings.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-166
+blog/ja/litellm-migration-config-map.md
+  s_08445e526c26de::t_bd4ab4a47da070 1-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "11c8ab94afce57933bbe3df7db9ecd696eb69ea6",
+  "prompts": {},
+  "sessions": {
+    "s_08445e526c26de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c70-845f-7c23-a3de-65abf9212ad1",
+        "model": "openai/gpt-6.2-astra"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  }
+}
