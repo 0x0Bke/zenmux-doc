@@ -184,7 +184,9 @@ This documentation is open source and available under the MIT License.
 
 ## Guides
 
-Practical guides on choosing and using AI gateways, written by the ZenMux team.
+Read the [ZenMux Blog](https://zenmux.ai/blog) for product updates and model announcements. Browse [Developer Guides](https://zenmux.ai/blog/guides) for practical advice on choosing models, integrating APIs, and troubleshooting requests.
+
+The following guides are also available as Markdown in this repository.
 
 ### English
 

@@ -10,6 +10,8 @@
 
 基于 VitePress 的多语言文档站点，是 [ZenMux 官方文档](https://docs.zenmux.ai/)的源码仓库。
 
+在 [ZenMux 博客](https://zenmux.ai/blog)了解产品更新和新模型发布。需要选择模型、接入 API 或排查请求问题时，可以查阅[开发者指南](https://zenmux.ai/blog/guides)。
+
 ## 快速开始
 
 1. 安装依赖
