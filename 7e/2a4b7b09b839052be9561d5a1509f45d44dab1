@@ -1,0 +1,107 @@
+README.md
+  s_3ea44b005fc636::t_3d5271c45409d3 213-223,233-235,245-246
+blog/en/ai-gateway-429-rate-limit-triage/README.md
+  s_3ea44b005fc636::t_2ccf14093f7a4d 1-401
+blog/en/ai-gateway-429-rate-limit-triage/sample.headers
+  s_3ea44b005fc636::t_89bd83c7c4acdb 1
+blog/en/ai-gateway-429-rate-limit-triage/sample.json
+  s_3ea44b005fc636::t_9dc347d15a5713 1
+blog/en/ai-gateway-429-rate-limit-triage/triage429.py
+  s_3ea44b005fc636::t_65f4f8fdb2531c 1-127
+blog/en/ai-gateway-rate-limit-scorecard/README.ja.md
+  s_3ea44b005fc636::t_c9311ec4cdd4a6 1-163
+blog/en/ai-gateway-rate-limit-scorecard/README.md
+  s_3ea44b005fc636::t_9640e6fb3f9492 1-163
+blog/en/ai-gateway-rate-limit-scorecard/provider-routing.json
+  s_3ea44b005fc636::t_c2dcc044cc7200 1-11
+blog/en/automatic-openai-api-failover/01-request.sh
+  s_3ea44b005fc636::t_f67f4c9d7f6008 1-20
+blog/en/automatic-openai-api-failover/02-inspect.sh
+  s_3ea44b005fc636::t_8a7fe2047c5127 1-10
+blog/en/automatic-openai-api-failover/03-validate.sh
+  s_3ea44b005fc636::t_b900521a153dfd 1-3
+blog/en/automatic-openai-api-failover/04-test-backup.sh
+  s_3ea44b005fc636::t_67035888848d25 1-12
+blog/en/automatic-openai-api-failover/README.md
+  s_3ea44b005fc636::t_fa22041f1c1f63 1-217
+blog/en/automatic-openai-api-failover/failover.py
+  s_3ea44b005fc636::t_a132ac7f83add0 1-19
+blog/en/automatic-openai-api-failover/release.json
+  s_3ea44b005fc636::t_6689a5d6eb3a85 1-9
+blog/en/awesome-claude-api-proxy-providers/README.md
+  s_3ea44b005fc636::t_77234560102c80 1-193
+blog/en/claude-code-team-api-keys/README.ko.md
+  s_3ea44b005fc636::t_c1d2ebc684a355 1-166
+blog/en/claude-code-team-api-keys/README.md
+  s_3ea44b005fc636::t_1683c238f63de1 1-166
+blog/en/claude-code-team-api-keys/examples/.claude/settings.json
+  s_3ea44b005fc636::t_fce1c167f4b9e2 1-5
+blog/en/claude-code-team-api-keys/start-claude.sh
+  s_3ea44b005fc636::t_82a708065a9dbb 1-7
+blog/en/claude-code-third-party-models-gateways/README.md
+  s_3ea44b005fc636::t_07c1e1e1c923ed 1-293
+blog/en/claude-code-third-party-models-gateways/bifrost/settings.json
+  s_3ea44b005fc636::t_a6c0fc0b360ed7 1-7
+blog/en/claude-code-third-party-models-gateways/claude-code-router/settings.json
+  s_3ea44b005fc636::t_f0dce98f625de1 1-8
+blog/en/claude-code-third-party-models-gateways/launch.py
+  s_3ea44b005fc636::t_bbdfcf12c7e9ed 1-128
+blog/en/claude-code-third-party-models-gateways/litellm/settings.json
+  s_3ea44b005fc636::t_415c070578d323 1-8
+blog/en/claude-code-third-party-models-gateways/openrouter/settings.json
+  s_3ea44b005fc636::t_030dbe8288b7b2 1-8
+blog/en/claude-code-third-party-models-gateways/portkey/settings.json
+  s_3ea44b005fc636::t_acdcb1f4c7b3b7 1-11
+blog/en/claude-code-third-party-models-gateways/vercel/settings.json
+  s_3ea44b005fc636::t_0187f3b208b3a2 1-7
+blog/en/claude-code-third-party-models-gateways/zenmux/settings.json
+  s_3ea44b005fc636::t_c7c676539427de 1-10
+blog/en/deepseek-api-providers-one-key-pricing/README.md
+  s_3ea44b005fc636::t_20da63cadf916a 1-233
+blog/en/deepseek-api-providers-one-key-pricing/estimate.py
+  s_3ea44b005fc636::t_87c22896c2a3ae 1-101
+blog/en/deepseek-api-providers-one-key-pricing/prices.csv
+  s_3ea44b005fc636::t_e5f042ceb85c9a 1-5
+blog/en/gpt-api-video-generation-examples/README.md
+  s_3ea44b005fc636::t_e2c6f5da6ec8cc 1-228
+blog/en/gpt-api-video-generation-examples/examples/native-request.json
+  s_3ea44b005fc636::t_9d0eec88454517 1-8
+blog/en/gpt-api-video-generation-examples/examples/vertex-request.json
+  s_3ea44b005fc636::t_6cadadbe0e23de 1-6
+blog/en/gpt-api-video-generation-examples/video.mjs
+  s_3ea44b005fc636::t_1bca47128ce240 1-195
+blog/en/gpt-api-video-generation-examples/video.py
+  s_3ea44b005fc636::t_8989a05341579a 1-212
+blog/en/litellm-alternatives-ai-gateway-reliability/README.ja.md
+  s_3ea44b005fc636::t_f289d521163be6 1-176
+blog/en/litellm-alternatives-ai-gateway-reliability/README.md
+  s_3ea44b005fc636::t_121721adbdb6bd 1-176
+blog/en/litellm-alternatives-ai-gateway-reliability/test-tickets.txt
+  s_3ea44b005fc636::t_18e0904479d76c 1-3
+blog/en/openrouter-alternatives-llm-gateways/README.ko.md
+  s_3ea44b005fc636::t_82400e076e377a 1-220
+blog/en/openrouter-alternatives-llm-gateways/README.md
+  s_3ea44b005fc636::t_0f7c8bc2e2a2a3 1-220
+blog/en/openrouter-alternatives-llm-gateways/litellm_config.yaml
+  s_3ea44b005fc636::t_d48858d6a5d0be 1-5
+blog/en/openrouter-alternatives-production-checklist/README.md
+  s_3ea44b005fc636::t_1a8830988a86cf 1-220
+blog/en/openrouter-alternatives-production-checklist/probe.bash
+  s_3ea44b005fc636::t_0258cb1fb74305 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7e2a4b7b09b839052be9561d5a1509f45d44dab1",
+  "prompts": {},
+  "sessions": {
+    "s_3ea44b005fc636": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273a5-50e1-7153-bffb-8fe10fa4ef84",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "0x0Bke <50791763+0x0Bke@users.noreply.github.com>"
+    }
+  }
+}

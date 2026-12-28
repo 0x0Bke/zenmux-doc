@@ -1,0 +1,24 @@
+README.md
+  s_de01928a238b47::t_2bfeb64f44c173 187-189
+readme/README_cn.md
+  s_de01928a238b47::t_2bfeb64f44c173 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9a737ceb377186a09a27199f8f6a84b237487678",
+  "prompts": {},
+  "sessions": {
+    "s_de01928a238b47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab1f-ee7b-7b52-a01f-e11c686cd480",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Bkeeeee <boyang0627@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2bfeb64f44c173": 8
+  }
+}
