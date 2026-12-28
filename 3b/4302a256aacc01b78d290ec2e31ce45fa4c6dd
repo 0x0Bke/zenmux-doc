@@ -1,0 +1,25 @@
+blog/en/ai-gateway-429-rate-limit-triage.md
+  s_3ea44b005fc636::t_e503c572927c9f 23-162,364
+blog/en/claude-code-third-party-models-gateways.md
+  s_3ea44b005fc636::t_c21c8ff8209623 3,13-19,27-165,347
+blog/en/deepseek-api-providers-one-key-pricing.md
+  s_3ea44b005fc636::t_f6e733c87e0ac9 9-131
+blog/en/gpt-api-video-generation-examples.md
+  s_3ea44b005fc636::t_ec064448e66112 9-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3b4302a256aacc01b78d290ec2e31ce45fa4c6dd",
+  "prompts": {},
+  "sessions": {
+    "s_3ea44b005fc636": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273a5-50e1-7153-bffb-8fe10fa4ef84",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "0x0Bke <50791763+0x0Bke@users.noreply.github.com>"
+    }
+  }
+}
