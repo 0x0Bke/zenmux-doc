@@ -1,0 +1,39 @@
+README.md
+  s_3ea44b005fc636::t_a9533dd56477ff 213-223,233-235,245-246
+blog/en/ai-gateway-429-rate-limit-triage.md
+  s_3ea44b005fc636::t_2588155c997b95 9-10,203,205,207,213-215,239,255,273,287,302,306,317,337,354,364,373,377,381,383,387,391,395,399,403
+blog/en/ai-gateway-rate-limit-scorecard.md
+  s_3ea44b005fc636::t_29ea399f3f1c8c 1,3-171,177-179,209,222,232,253,257,271,295,305,309,311,315,319,323,327,331
+blog/en/automatic-openai-api-failover.md
+  s_3ea44b005fc636::t_0b00f23b528a77 7-8
+blog/en/claude-code-team-api-keys.md
+  s_3ea44b005fc636::t_3bbdb9054af623 1,3-174,180-182,186,192,196,211,223,229,252,274,278,287,291,293,297,301,307,311,315,317,321,325,329,333,337
+blog/en/claude-code-third-party-models-gateways.md
+  s_3ea44b005fc636::t_9330dbe605125e 7-8,15-21,29
+blog/en/deepseek-api-providers-one-key-pricing.md
+  s_3ea44b005fc636::t_828fdd429e6799 7-8
+blog/en/gpt-api-video-generation-examples.md
+  s_3ea44b005fc636::t_e7f513a6fdd727 7-8,11
+blog/en/litellm-alternatives-ai-gateway-reliability.md
+  s_3ea44b005fc636::t_cea2a05f49d3da 1,3-184,190-192,196,226,230,240,261,283,306,331,335,337,341,345,349,353,357
+blog/en/openrouter-alternatives-llm-gateways.md
+  s_3ea44b005fc636::t_ef205a7c845290 1,3-228,234-236,250,254,275,290,294,301,322,326,352,372,391,413,419,423,425,429,433,437,441,445
+blog/en/openrouter-alternatives-production-checklist.md
+  s_3ea44b005fc636::t_6455ae684ff719 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5439b2058b92b17933ef00e4c9325090fbcf47e6",
+  "prompts": {},
+  "sessions": {
+    "s_3ea44b005fc636": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273a5-50e1-7153-bffb-8fe10fa4ef84",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "0x0Bke <50791763+0x0Bke@users.noreply.github.com>"
+    }
+  }
+}
